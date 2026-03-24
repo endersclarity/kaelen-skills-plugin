@@ -1,15 +1,17 @@
 {
-  "name": "kaelen-skills",
-  "description": "Portable skills for product development, writing, job search, UI/UX cloning, and Claude Code authoring",
+  "name": "kaelen-skills-marketplace",
   "owner": {
     "name": "Kaelen Jennings",
-    "url": "https://github.com/endersclarity"
+    "email": "endersclarity@gmail.com"
+  },
+  "metadata": {
+    "description": "Portable skills for product development, writing, job search, UI/UX cloning, and Claude Code authoring"
   },
   "plugins": [
     {
       "name": "kaelen-skills",
       "description": "33 portable skills: PRD creation, resume tailoring, human writing, UI cloning pipeline, brand voice, elevator pitches, SOPs, and more. Works in CLI, Desktop, and Cowork.",
-      "source": ".",
+      "source": "./plugins/kaelen-skills",
       "version": "1.0.0"
     }
   ]
