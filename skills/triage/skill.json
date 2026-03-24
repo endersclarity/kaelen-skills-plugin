@@ -1,0 +1,43 @@
+{
+  "name": "triage",
+  "version": "1.1.0",
+  "description": "Systematically diagnose, fix, validate, and commit runtime issues with efficiency improvements",
+  "author": "Kaelen",
+  "tags": ["debugging", "runtime-issues", "systematic-fixing", "validation", "end-to-end", "quick-triage"],
+  "trigger": "When something is broken in a running application",
+  "phases": [
+    "quick-triage",
+    "comprehensive-diagnosis",
+    "root-cause-analysis",
+    "solution-planning-validation",
+    "execute-test",
+    "document-commit"
+  ],
+  "requires": {
+    "mcp": ["sequential-thinking", "chrome-devtools"],
+    "tools": ["docker", "git"],
+    "agents": ["general-purpose"]
+  },
+  "outputs": {
+    "triage_session": ".bmad-ephemeral/triage/TIMESTAMP-session.md",
+    "changelog": "CHANGELOG.md",
+    "commit": "Detailed commit with triage context"
+  },
+  "estimated_time": {
+    "p0_critical": "60-90 minutes (full triage)",
+    "p1_major": "30-60 minutes (streamlined)",
+    "p2_minor": "15-30 minutes (quick fix)"
+  },
+  "improvements_from_v1": [
+    "Added Phase 0 (Quick Triage) - 30-second assessment",
+    "Combined Plan + Validation (reduced redundancy)",
+    "Combined Execute + Test (continuous verification)",
+    "Single session document (not 6 separate files)",
+    "Rollback verification included",
+    "Decision gates at transitions",
+    "Automatic time tracking",
+    "Severity-based workflows (P0/P1/P2)",
+    "6 phases instead of 7 (more efficient)"
+  ],
+  "success_rate_target": "90%"
+}

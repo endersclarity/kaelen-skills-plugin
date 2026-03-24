@@ -1,0 +1,10 @@
+{
+  "capabilities": [
+    {
+      "name": "create-venture-brief",
+      "menu-code": "CVB",
+      "description": "Produces hybrid venture brief combining BMAD product brief with anti-goals, kill-trigger experiments, and decision log.",
+      "supports-headless": true
+    }
+  ]
+}

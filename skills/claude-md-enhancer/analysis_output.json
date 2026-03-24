@@ -1,0 +1,71 @@
+{
+  "file_metrics": {
+    "char_count": 18394,
+    "line_count": 447,
+    "word_count": 2413,
+    "heading_count": 52,
+    "code_block_count": 11
+  },
+  "sections_found": [
+    "⚠️ SESSION START PROTOCOL (MANDATORY)",
+    "⚡ REAL-TIME DOCUMENTATION PROTOCOL",
+    "Repository Purpose",
+    "Directory Structure",
+    "Job Search Context",
+    "Working With Job Search Materials",
+    "Writing Style Guidelines",
+    "Mobile Conversation Processing",
+    "Key Principles",
+    "BMAD Framework",
+    "Gmail + HubSpot Integration",
+    "Important Notes",
+    "Job Search Skills (User Skills)",
+    "Research Tools Comparison"
+  ],
+  "missing_sections": [
+    "Quick Navigation",
+    "Core Principles",
+    "Tech Stack",
+    "Workflow Instructions",
+    "Quality Checklist",
+    "File Organization",
+    "Common Commands",
+    "References"
+  ],
+  "structure_analysis": {
+    "has_main_title": true,
+    "has_navigation_section": false,
+    "has_code_examples": true,
+    "has_links": true,
+    "mentions_modular_architecture": true,
+    "section_count": 14,
+    "subsection_count": 33,
+    "hierarchy_depth": 3
+  },
+  "issues": [
+    {
+      "type": "length_critical",
+      "severity": "high",
+      "message": "File is too long (447 lines). Recommended: split into modular files."
+    },
+    {
+      "type": "missing_critical_sections",
+      "severity": "high",
+      "message": "Missing critical sections: Core Principles, Tech Stack, Workflow"
+    },
+    {
+      "type": "empty_sections",
+      "severity": "low",
+      "message": "Some sections appear to be empty"
+    }
+  ],
+  "quality_score": 40,
+  "recommendations": [
+    "CRITICAL: Split into modular files - create backend/CLAUDE.md, frontend/CLAUDE.md, etc.",
+    "CRITICAL: Missing critical sections: Core Principles, Tech Stack, Workflow",
+    "Reduce root CLAUDE.md to <150 lines - move detailed guides to context-specific files",
+    "Add essential sections: Core Principles, Tech Stack, Workflow Instructions",
+    "Add Quick Navigation section with links to context-specific guides",
+    "Overall quality score is 40/100 - prioritize critical improvements"
+  ]
+}

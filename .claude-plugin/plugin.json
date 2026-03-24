@@ -1,0 +1,24 @@
+{
+  "name": "kaelen-skills",
+  "version": "1.0.0",
+  "description": "Portable skills for product development, writing, job search, UI/UX, and Claude Code authoring. Works in CLI, Desktop, and Cowork.",
+  "author": {
+    "name": "Kaelen Jennings",
+    "email": "endersclarity@gmail.com",
+    "url": "https://github.com/endersclarity"
+  },
+  "repository": "https://github.com/endersclarity/kaelen-skills-plugin",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "prd",
+    "writing",
+    "job-search",
+    "ui-cloner",
+    "claude-code",
+    "bmad",
+    "resume",
+    "brand",
+    "sop"
+  ]
+}
